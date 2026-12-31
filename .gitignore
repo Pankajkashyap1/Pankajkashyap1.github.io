@@ -21,6 +21,4 @@ yarn-debug.log*
 yarn-error.log*
 
 # original template assets (not part of React build)
-/index.html
-/umesh_profile.jpg
-/umesh_kashyap_resume.pdf
+/.umesh_backup
